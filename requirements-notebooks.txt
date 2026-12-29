@@ -1,0 +1,13 @@
+# Notebooks (designed for Google Colab with a GPU)
+-r requirements.txt
+fiftyone
+huggingface_hub
+matplotlib
+pandas
+pycocotools
+scikit-learn
+scipy
+seaborn
+torchinfo
+torchmetrics
+tqdm

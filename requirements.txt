@@ -1,0 +1,7 @@
+# Web application
+flask>=3.0
+pillow>=10.1
+numpy
+opencv-python-headless
+torch>=2.3
+torchvision>=0.18
